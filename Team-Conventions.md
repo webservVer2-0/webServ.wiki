@@ -1,9 +1,9 @@
 # Team Conventions 
 
 ## OUTLINE
-본 페이지는 웹서브 진행을 위해 최소한으로 룰을 지정하며, 팀 전체를 위한 최소한의 룰입니다. 이를 숙지하시고 진행해주십시오.
-웹서브 과제 자체가 난이도가 어렵다거나, 복잡한 개념이 필요한 것이 아닙니다. 오히려 본 과제에서 핵심은 '모듈'화를 위한 '코딩' 과정의 설계라고 생각합니다. 
-팀원끼리의 이해, 팀원 끼리의 소통이 제대로 되지 않으면 참으로 힘든 과제이고, 이를 위해 룰과 컨벤션의 초안을 미리 준비해두었습니다 👍 
+본 페이지는 웹서브 진행을 위해 최소한으로 룰을 지정하며, 팀 전체를 위한 최소한의 룰입니다. 이를 숙지하시고 진행해주십시오.<br>
+웹서브 과제 자체가 난이도가 어렵다거나, 복잡한 개념이 필요한 것이 아닙니다. 오히려 본 과제에서 핵심은 '모듈'화를 위한 '코딩' 과정의 설계라고 생각합니다. <br>
+팀원끼리의 이해, 팀원 끼리의 소통이 제대로 되지 않으면 참으로 힘든 과제이고, 이를 위해 룰과 컨벤션의 초안을 미리 준비해두었습니다 👍 <br>
 꼭꼭 숙지 부탁드립니다! 
 
 ## 팀빌딩을 위한 5가지 핵심 룰
@@ -54,17 +54,20 @@ class example {
 
 ### Commit Conventions
 - commit의 기준 : commit은 아래 커밋 타입에 맞게 commit들을 분리한다.
+- commit은 되도록이면, 기능 단위로 세분화하여서 짧게 사용하고 pull request 머지 시킨다. 
+- pull request 는 가능한 '2명' 이상의 review 후 merge 가 가능하다. 이때는 review 후 브랜치를 삭제한다. 
+- 그러나 부득이 바쁜 경우, 혹은 해당 구현 사항이 당장 필요하여 부득이 origin 브랜치에 merge가 되어야 하는 경우 강제 merge 후 브랜치를 `**삭제하지 않는다.**` 이후 review 시간에 이 내용에 대해 반드시 review 후 해당 pull request 를 삭제한다. 
 - commit의 타입
-  - FEAT: 기능을 추가 또는 수정
-  - ENV: 개발 환경을 추가 또는 수정 (eslint 변경, dockerfile 변경 등)
-  - FIX: 버그를 해결
-  - DOCS: 문서를 수정 ([README.md](http://readme.md/) 변경, swagger)
-  - STYLE: 코드 스타일 변경 (prettier, npm run lint 등)
-  - REFACT: 코드를 리팩토링, 기능은 같고 코드가 변경
-  - TEST: 테스트 코드를 추가 또는 수정
-  - MERGE: 풀 리퀘스트 머지할 경우
-  - CHORE: 단순오타
-  - WIP: working in process 아직 작업중인 내용
+  - `FEAT`: 기능을 추가 또는 수정
+  - `ENV`: 개발 환경을 추가 또는 수정 (eslint 변경, dockerfile 변경 등)
+  - `FIX`: 버그를 해결
+  - `DOCS`: 문서를 수정 ([README.md](http://readme.md/) 변경, swagger)
+  - `STYLE`: 코드 스타일 변경 (prettier, npm run lint 등)
+  - `REFACT`: 코드를 리팩토링, 기능은 같고 코드가 변경
+  - `TEST`: 테스트 코드를 추가 또는 수정
+  - `MERGE`: 풀 리퀘스트 머지할 경우
+  - `CHORE`: 단순오타
+  - `WIP`: working in process 아직 작업중인 내용
 
 ### commit 예시
 
