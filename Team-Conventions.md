@@ -38,7 +38,7 @@
 - Define 이 필요한 리터럴은 되도록이면 enum 을 활용해서 작성하기
 - 일반변수는 snake case ex) `var_case1`
 - 멤버변수는 snake case. 하지만 끝에 언더바 붙힘. ex) `this_is_example_`
-- 모든 함수는 Pascal case. (Ex. void Example_Fun)
+- 모든 함수는 Pascal case. (Ex. void ExampleFun)
 
 ```cpp
 int num; // 일반변수 snake case
@@ -47,7 +47,7 @@ class example {
 
   int test_; // 멤버변수 snake case + _
 
-  void Example_Function(); // 함수는 Pascal case
+  void ExampleFunction(); // 함수는 Pascal case
 
 }
 ```
