@@ -2,7 +2,6 @@
 
 
 ```
-
 MethodGetReady(s_client_type*& client)
 {
   if (캐시파일)
@@ -99,6 +98,13 @@ WorkGet(struct kevent* event)
 }
 
 ```
+
+
+
+
+
+
+
 
 
 
