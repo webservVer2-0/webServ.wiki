@@ -1,6 +1,7 @@
 현낌님은 보시오.
 
 
+```
 
 MethodGetReady(s_client_type*& client)
 {
@@ -96,6 +97,8 @@ WorkGet(struct kevent* event)
 
   return ;
 }
+
+```
 
 
 
