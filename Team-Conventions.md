@@ -61,7 +61,7 @@ class example {
   - `FEAT`: 기능을 추가 또는 수정
   - `ENV`: 개발 환경을 추가 또는 수정 (eslint 변경, dockerfile 변경 등)
   - `FIX`: 버그를 해결
-  - `DOCS`: 문서를 수정 ([README.md](http://readme.md/) 변경, swagger)
+  - `DOCS`: 문서를 수정 (README.md 변경, swagger)
   - `STYLE`: 코드 스타일 변경 (prettier, npm run lint 등)
   - `REFACT`: 코드를 리팩토링, 기능은 같고 코드가 변경
   - `TEST`: 테스트 코드를 추가 또는 수정
